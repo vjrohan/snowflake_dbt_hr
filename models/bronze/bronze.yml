@@ -1,0 +1,14 @@
+version: 2
+sources:
+  - name: hr               
+    database: hr            
+    schema: public  
+    tables:
+      - name: raw_hr
+ 
+
+models:
+  - name: dim_department
+    columns:
+      - name: department_id
+      - name: department_name
