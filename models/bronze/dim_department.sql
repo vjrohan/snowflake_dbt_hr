@@ -1,4 +1,4 @@
-{{ config(materialized='table') }}
+{{ config(materialized='table', database='hr_layers', schema='bronze_layer') }}
 with department_dimension as (
 
 select distinct department from {{source('hr','raw_hr')}}
