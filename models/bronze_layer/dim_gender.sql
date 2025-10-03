@@ -1,7 +1,7 @@
 {{ config(materialized='table', database='hr_layers', schema='bronze_layer') }}
 with gender_dimension as (
 
-select distinct gender from {{source('hr','raw_hr')}}
+select distinct ifnull(gender,'NA') as gender from {{source('hr','raw_hr')}}
 
 
 )
